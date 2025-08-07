@@ -13,5 +13,6 @@ struct painoWindowApp: App {
         WindowGroup {
             ContentView()
         }
+        .defaultSize(CGSize(width: 600, height: 400))
     }
 }

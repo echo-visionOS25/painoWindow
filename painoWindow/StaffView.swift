@@ -8,11 +8,18 @@
 import SwiftUI
 
 struct StaffView: View {
+    var space: CGFloat = 1
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack(spacing: 10 * space) {
+                   ForEach(0..<5) { _ in
+                       Rectangle()
+                           .frame(height: 2)
+                           .foregroundColor(.black)
+                   }
+               }
     }
 }
 
 #Preview {
-    StaffView()
+    StaffView(space: 2)
 }
